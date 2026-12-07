@@ -1,0 +1,10 @@
+{
+  "apps": [
+    "com.whatsapp",
+    "com.spotify.music",
+    "com.duolingo",
+    "com.budget.tracker_app",
+    "com.google.android.apps.maps"
+  ],
+  "maxItems": 20
+}
